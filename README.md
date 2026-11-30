@@ -2,7 +2,8 @@
 
 > **Organizational transformation and executive capability assessment analytics dashboard.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://curium-solutions-ass-27no.bolt.host)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **Curium Solutions Assessment Dashboard** translates organizational readiness surveys and leadership diagnostics into actionable heatmaps, capability gap analyses, and transformation roadmaps for consulting and executive teams.
